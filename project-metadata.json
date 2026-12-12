@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-bdix-speedtest-discovery",
+  "title": "UnlimitedBD BDIX Speedtest Discovery",
+  "summary": "Reconcile explicitly sourced and authorized Bangladesh bandwidth-test server catalog records, applying freshness, declared network affiliation and capacity filters.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Operator-collected catalog records with HTTPS root origins, source references, verified-at timestamps, declared capacity, test permission and network claims.",
+    "outputs": "Deduplicated eligible origins with explicit provenance and rejected entries with reasons.",
+    "limitations": "Catalog discovery and filtering only, not Internet search, live speed testing or independent validation of BDIX or ISPAB-NIX membership. All example claims are synthetic. Do not test an origin without explicit authorization."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "bdix",
+    "speedtest",
+    "bangladesh",
+    "server-catalog",
+    "networking",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Bdix",
+    "#Speedtest",
+    "#Bangladesh",
+    "#ServerCatalog",
+    "#Networking",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Reconcile explicitly sourced and authorized Bangladesh bandwidth-test server catalog records, applying freshness, declared network affiliation and capacity filters. Inputs: Operator-collected catalog records with HTTPS root origins, source references, verified-at timestamps, declared capacity, test permission and network claims. Outputs: Deduplicated eligible origins with explicit provenance and rejected entries with reasons. Limits: Catalog discovery and filtering only, not Internet search, live speed testing or independent validation of BDIX or ISPAB-NIX membership. All example claims are synthetic. Do not test an origin without explicit authorization.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

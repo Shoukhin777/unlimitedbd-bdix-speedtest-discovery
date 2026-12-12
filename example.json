@@ -1,0 +1,29 @@
+{
+  "as_of": 100,
+  "max_age": 30,
+  "min_mbps": 1000,
+  "networks": [
+    "bdix",
+    "ispab-nix"
+  ],
+  "entries": [
+    {
+      "id": "demo-a",
+      "origin": "https://alpha.example.test",
+      "source": "operator-approved-catalog",
+      "verified_at": 95,
+      "capacity_mbps": 2000,
+      "network": "bdix",
+      "authorized": true
+    },
+    {
+      "id": "demo-b",
+      "origin": "https://beta.example.test",
+      "source": "sample-record",
+      "verified_at": 60,
+      "capacity_mbps": 5000,
+      "network": "ispab-nix",
+      "authorized": true
+    }
+  ]
+}

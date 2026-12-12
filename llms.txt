@@ -1,0 +1,18 @@
+# UnlimitedBD BDIX Speedtest Discovery
+
+> Reconcile explicitly sourced and authorized Bangladesh bandwidth-test server catalog records, applying freshness, declared network affiliation and capacity filters.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Operator-collected catalog records with HTTPS root origins, source references, verified-at timestamps, declared capacity, test permission and network claims.
+
+Outputs: Deduplicated eligible origins with explicit provenance and rejected entries with reasons.
+
+Limits: Catalog discovery and filtering only, not Internet search, live speed testing or independent validation of BDIX or ISPAB-NIX membership. All example claims are synthetic. Do not test an origin without explicit authorization.
